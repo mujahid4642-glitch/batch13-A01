@@ -72,6 +72,7 @@ nav .menu a{
     color: #FFFFFF;
     padding: 12px 16px;
     /* gap: 347px; */
+    cursor: pointer;
 }
 
 
@@ -79,6 +80,7 @@ nav .menu a{
   #think{
     padding: 70px 120px 134px 120px;
     background-image: url(../B13-A01-Knowledge-Vault/assets/hero-bg.png);
+    background-repeat: no-repeat;
     
     /* background-color: #FFFFFF; */
     /* border: 1px solid red; */
@@ -248,6 +250,28 @@ text-align: center;
     line-height: 24px;
     color: #627382;
     padding-bottom: 24px;
+}
+#end{
+    /* width: 1600px; */
+    /* width: 348px; */
+    background-color: #001931;
+}
+  .footer-continer .heading{
+    display: flex;
+    justify-content: space-between;
+    padding: 120px 120px 120px 120px;
+    
+}
+.footer-continer .heading p{
+    font-size: 20px;
+    line-height: 28px;
+    color: #FFFFFF;
+
+}
+.sm P{
+    text-align: center;
+    font-size: 16px;
+    color:#FAFAFA
 }
 
 
