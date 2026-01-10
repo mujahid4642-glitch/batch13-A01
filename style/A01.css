@@ -52,7 +52,7 @@ nav{
     display: flex;
   list-style-type: none;
   gap: 32px;
-  align-items: center;
+ align-items: center;
 }
 
 nav .menu a{
@@ -73,6 +73,170 @@ nav .menu a{
     padding: 12px 16px;
     /* gap: 347px; */
 }
+
+
+
+  #think{
+    padding: 70px 120px 134px 120px;
+    background-image: url(../B13-A01-Knowledge-Vault/assets/hero-bg.png);
+    
+    /* background-color: #FFFFFF; */
+    /* border: 1px solid red; */
+   width: 1600px;
+    
+  }
+  
+    #think .think-continer{
+        /* width: 1360px; */
+        /* height: 379px; */
+        /* margin: 0 auto; */
+        text-align: center;
+        padding: 115px 120px 179px 120px;
+        /* border: 1px solid red; */
+    }
+
+    .think-heading h6{
+       background-color: #FFFFFF;
+       font-size: 16px;
+       font-weight: 500;
+       color: #469165;
+       margin-bottom: 16px;
+       padding: 8px 12px 8px 34px;
+       border-radius: 10000px;
+    }
+
+    .think-heading h1{
+        font-size: 72px;
+        font-weight: 700;
+        
+
+        color: #30B868 ;
+        line-height: 84px;
+        margin-bottom: 16px;
+        
+       
+
+    }
+    .think-heading p{
+        font-size: 18px;
+        color:#FFFFFF;
+        line-height: 24px;
+        margin-bottom: 32px;
+       
+       
+
+    }
+    div .btm{
+        font-size: 16px;
+        font-weight: 700;
+        padding: 16px 16px 16px 46px;
+        border: none;
+
+    }
+
+       
+    #skill{
+        
+        padding: 120px 0px 120px 120px;
+    
+    
+    }
+    
+   #skill .skill-continar{
+    text-align: center;
+    max-width: 1360px;
+    /* height: 448px; */
+    /* margin: 0 auto; */
+
+
+   }
+   .skill-continar .skill-heading h2{
+    font-size: 48px;
+    font-weight: 700px;
+    color:#001931;
+    margin-bottom: 16px;
+   }
+   .skill-continar .skill-heading p{
+    font-size: 16px;
+    color: #627382;
+    margin-bottom: 44px;
+   }
+   div .skill-box{
+    display: flex;
+    gap: 24px;
+   }
+   .skill-box .skill-card{
+    /* border: 1px solid red; */
+    padding: 24px 24px;
+    background-color: #FFFFFF;
+   }
+   .skill-box .skill-card img{
+
+   }
+   .skill-box .skill-card h3{
+    font-size: 24px;
+    font-weight: 600px;
+    color: #001931;
+
+   }
+   .skill-box .skill-card p{
+    font-size: 16px;
+    color: #627382;
+    line-height: 20px;
+   }
+
+   #brin{
+    /* width: 1600px; */
+    /* height: 840px; */
+    /* border: 1px solid red; */
+    padding: 120px 120px 120px 120px ;
+    background-color: #FFFFFF;
+
+
+   }
+
+   #brin .brin-continer{
+    
+    /* border: 1px solid red; */
+    width: 1360px;
+    margin: 0 auto;
+   }
+
+#brin .brin-continer .brin-box-f{
+    text-align: right;
+}
+.brin-box-f h6{
+    font-size: 16px;
+    color: #469165;
+}
+.brin-box-f h1{
+    font-size: 48;
+    font-weight:700px ;
+
+color: #001931;
+}
+.brin-box-f p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+.brin-box-f  .pl{
+    list-style-type: none;
+    font-size: 16px;
+    color: #001931;
+}
+
+
+   
+
+   
+   
+
+
+
+
+
+
 
 
 
