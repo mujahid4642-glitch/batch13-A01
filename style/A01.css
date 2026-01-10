@@ -226,6 +226,30 @@ color: #001931;
     color: #001931;
 }
 
+#ready{
+    width: 1600px;
+
+
+}
+#ready .ready-continer{
+padding: 2px 120px 120px 120px;
+text-align: center;
+
+}
+
+.ready-continer h1{
+    font-size: 40px;
+    font-weight: 700px;
+    color: #001931;
+    padding-bottom: 16px;
+}
+.ready-continer p{
+    font-size: 16px;
+    line-height: 24px;
+    color: #627382;
+    padding-bottom: 24px;
+}
+
 
    
 
